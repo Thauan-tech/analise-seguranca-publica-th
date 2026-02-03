@@ -6,7 +6,7 @@ Resumo dos Insights Analíticos
 1. Análise de Apreensão de Drogas (Eficiência Logística)
 Insight: O estado do Paraná liderou o volume de apreensões em 2025, totalizando 566.314 kg.
 
-Comentário Técnico: Este dado evidencia o papel estratégico do Paraná como corredor logístico fronteiriço. O alto volume de apreensões pode ser interpretado como um indicador de eficiência na fiscalização rodoviária e interagências, visto que o estado é uma das principais portas de entrada para o escoamento de ilícitos para o restante do país e portos.
+Este dado evidencia o papel estratégico do Paraná como corredor logístico fronteiriço. O alto volume de apreensões pode ser interpretado como um indicador de eficiência na fiscalização rodoviária e interagências, visto que o estado é uma das principais portas de entrada para o escoamento de ilícitos para o restante do país e portos.
 
 2. Dinâmica de Pessoas Desaparecidas em SC
 Insight: "Pessoa Localizada" superou o registro de "Pessoa Desaparecida".
@@ -23,4 +23,4 @@ Ceará e Pernambuco: A liderança desses estados no ranking de vitimização por
 
 SC e SP: Apresentaram os menores índices proporcionais.
 
-Comentário Técnico: Estes estados demonstram maior maturidade institucional. Em SC, os baixos índices podem ser atribuídos a indicadores socioeconômicos favoráveis somados a uma polícia de forte presença comunitária e tecnológica. Em SP, o controle de indicadores de homicídios reflete políticas de longo prazo focadas em inteligência e centralização de dados.
+Estes estados demonstram maior maturidade institucional. Em SC, os baixos índices podem ser atribuídos a indicadores socioeconômicos favoráveis somados a uma polícia de forte presença comunitária e tecnológica. Em SP, o controle de indicadores de homicídios reflete políticas de longo prazo focadas em inteligência e centralização de dados.
